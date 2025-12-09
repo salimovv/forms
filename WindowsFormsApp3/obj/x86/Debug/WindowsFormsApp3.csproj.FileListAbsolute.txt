@@ -1,0 +1,16 @@
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\bin\x86\Debug\Database11.accdb
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\bin\x86\Debug\WindowsFormsApp3.exe.config
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\bin\x86\Debug\WindowsFormsApp3.exe
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\bin\x86\Debug\WindowsFormsApp3.pdb
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.csproj.AssemblyReference.cache
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.Form1.resources
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.Form2.resources
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.Form3.resources
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.Form4.resources
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.Form5.resources
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.Form7.resources
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.Properties.Resources.resources
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.csproj.GenerateResource.cache
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.exe
+C:\Users\PC\OneDrive\Рабочий стол\WindowsFormsApp3\WindowsFormsApp3\obj\x86\Debug\WindowsFormsApp3.pdb
